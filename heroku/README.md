@@ -1,4 +1,4 @@
-# Graph API Webhooks Heroku Sample
+# BAM API Webhooks Heroku Sample
 
 This is a sample client for Facebook's [Webhooks](https://developers.facebook.com/docs/graph-api/webhooks/) product and Instagram's [Subscriptions API](https://www.instagram.com/developer/subscriptions/), powered by [Node.js on Heroku](https://devcenter.heroku.com/articles/getting-started-with-nodejs).
 
@@ -24,4 +24,4 @@ This is a sample client for Facebook's [Webhooks](https://developers.facebook.co
 
     [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/fbsamples/graph-api-webhooks-samples/)
 
-1. Refer to [Threads' Webhooks Documentation](https://developers.facebook.com/docs/threads/webhooks) and set up Threads Webhooks product as a sub use case under the Threads API main use case. Also, set up your webhooks callback URL as `https://<your-subdomain>.herokuapp.com/threads`. It is recommended that you set a `TOKEN` [config var](https://devcenter.heroku.com/articles/config-vars) as part of the set up of your Heroku app to secure requests. If you choose not to set a config var, then you will need to set a verify token of 'token' when configuring the callback URL.
+1. Refer to [Threads' Webhooks Documentation](https://developers.facebook.com/docs/threads/webhooks) and set up Threads Webhooks product as a sub use case under the Threads API main use case. Also, set up your webhooks callback URL as `https://<your-subdomain>.herokuapp.com/threads`. It is recommended that you set a `TOKEN` [config var](https://devcenter.heroku.com/articles/config-vars) as part of the set up of your Heroku app to securem requests. If you choose not to set a config var, then you will need to set a verify token of 'token' when configuring the callback URL.
